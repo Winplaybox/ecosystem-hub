@@ -710,6 +710,366 @@
       "repos": [
         "winplaybox-YT/channel-versus-split"
       ]
+    },
+    {
+      "name": "META_BACHKE_DIKHAO_PAGE_ID",
+      "purpose": "Bachke Dikhao: Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-bachke-dikhao"
+      ]
+    },
+    {
+      "name": "META_BACHKE_DIKHAO_IG_USER_ID",
+      "purpose": "Bachke Dikhao: Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-bachke-dikhao"
+      ]
+    },
+    {
+      "name": "META_BACHKE_DIKHAO_PAGE_TOKEN",
+      "purpose": "Bachke Dikhao: Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-bachke-dikhao"
+      ]
+    },
+    {
+      "name": "META_BREAKING_DESK_PAGE_ID",
+      "purpose": "Breaking Desk: Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-breaking-desk"
+      ]
+    },
+    {
+      "name": "META_BREAKING_DESK_IG_USER_ID",
+      "purpose": "Breaking Desk: Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-breaking-desk"
+      ]
+    },
+    {
+      "name": "META_BREAKING_DESK_PAGE_TOKEN",
+      "purpose": "Breaking Desk: Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-breaking-desk"
+      ]
+    },
+    {
+      "name": "META_VERSUS_SPLIT_PAGE_ID",
+      "purpose": "Versus Split: Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-versus-split"
+      ]
+    },
+    {
+      "name": "META_VERSUS_SPLIT_IG_USER_ID",
+      "purpose": "Versus Split: Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-versus-split"
+      ]
+    },
+    {
+      "name": "META_VERSUS_SPLIT_PAGE_TOKEN",
+      "purpose": "Versus Split: Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-versus-split"
+      ]
+    },
+    {
+      "name": "META_AI_FREE_HINDI_PAGE_ID",
+      "purpose": "AI Free Hindi: Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-ai-free-hindi"
+      ]
+    },
+    {
+      "name": "META_AI_FREE_HINDI_IG_USER_ID",
+      "purpose": "AI Free Hindi: Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-ai-free-hindi"
+      ]
+    },
+    {
+      "name": "META_AI_FREE_HINDI_PAGE_TOKEN",
+      "purpose": "AI Free Hindi: Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-ai-free-hindi"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_HI_PAGE_ID",
+      "purpose": "MindNest Tales (Hindi): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_HI_IG_USER_ID",
+      "purpose": "MindNest Tales (Hindi): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_HI_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Hindi): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_ES_PAGE_ID",
+      "purpose": "MindNest Tales (Spanish): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_ES_IG_USER_ID",
+      "purpose": "MindNest Tales (Spanish): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_ES_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Spanish): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_AR_PAGE_ID",
+      "purpose": "MindNest Tales (Arabic): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_AR_IG_USER_ID",
+      "purpose": "MindNest Tales (Arabic): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_AR_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Arabic): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_DE_PAGE_ID",
+      "purpose": "MindNest Tales (German): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_DE_IG_USER_ID",
+      "purpose": "MindNest Tales (German): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_DE_PAGE_TOKEN",
+      "purpose": "MindNest Tales (German): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_JA_PAGE_ID",
+      "purpose": "MindNest Tales (Japanese): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_JA_IG_USER_ID",
+      "purpose": "MindNest Tales (Japanese): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_JA_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Japanese): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_KO_PAGE_ID",
+      "purpose": "MindNest Tales (Korean): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_KO_IG_USER_ID",
+      "purpose": "MindNest Tales (Korean): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_KO_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Korean): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FIL_PAGE_ID",
+      "purpose": "MindNest Tales (Filipino): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FIL_IG_USER_ID",
+      "purpose": "MindNest Tales (Filipino): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FIL_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Filipino): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_EN_PAGE_ID",
+      "purpose": "MindNest Tales (English): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_EN_IG_USER_ID",
+      "purpose": "MindNest Tales (English): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_EN_PAGE_TOKEN",
+      "purpose": "MindNest Tales (English): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_PT_PAGE_ID",
+      "purpose": "MindNest Tales (Portuguese): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_PT_IG_USER_ID",
+      "purpose": "MindNest Tales (Portuguese): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_PT_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Portuguese): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FR_PAGE_ID",
+      "purpose": "MindNest Tales (French): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FR_IG_USER_ID",
+      "purpose": "MindNest Tales (French): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FR_PAGE_TOKEN",
+      "purpose": "MindNest Tales (French): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_VI_PAGE_ID",
+      "purpose": "MindNest Tales (Vietnamese): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_VI_IG_USER_ID",
+      "purpose": "MindNest Tales (Vietnamese): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_VI_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Vietnamese): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
     }
   ],
   "variables": [

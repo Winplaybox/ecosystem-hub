@@ -43,6 +43,11 @@ export function lintConfig(config, registry) {
     const s = config.secrets.find((x) => x.name === c.youtubeTokenSecret);
     if (!s) out.push(`channel ${c.id}: ${c.youtubeTokenSecret} not in config.json`);
     else if (!consumers(s, registry).includes(c.repo)) out.push(`channel ${c.id}: ${c.youtubeTokenSecret} does not list ${c.repo}`);
+    for (const suf of c.metaSecretPrefix ? ["PAGE_ID", "IG_USER_ID", "PAGE_TOKEN"] : []) {
+      const m = config.secrets.find((x) => x.name === `${c.metaSecretPrefix}_${suf}`);
+      if (!m) out.push(`channel ${c.id}: ${c.metaSecretPrefix}_${suf} not in config.json`);
+      else if (!consumers(m, registry).includes(c.repo)) out.push(`channel ${c.id}: ${m.name} does not list ${c.repo}`);
+    }
   }
   return out;
 }

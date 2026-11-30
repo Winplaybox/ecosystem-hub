@@ -78,7 +78,8 @@
         "narrated": false
       },
       "youtubeHandle": "@ChakraPuzzle",
-      "youtubeTokenSecret": "YT_TOKEN_CHAKRA_PUZZLE"
+      "youtubeTokenSecret": "YT_TOKEN_CHAKRA_PUZZLE",
+      "metaSecretPrefix": "META_CHAKRA"
     },
     {
       "id": "kaali-peeli-chase",
@@ -100,7 +101,8 @@
         "narrated": false
       },
       "youtubeHandle": "@KaaliPeeliChase",
-      "youtubeTokenSecret": "YT_TOKEN_KAALI_PEELI_CHASE"
+      "youtubeTokenSecret": "YT_TOKEN_KAALI_PEELI_CHASE",
+      "metaSecretPrefix": "META_KPC"
     },
     {
       "id": "epicbharatsaga",
@@ -120,7 +122,8 @@
         "narrated": true
       },
       "youtubeHandle": "@EpicBharatSaga",
-      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA"
+      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA",
+      "metaSecretPrefix": "META_EBS"
     },
     {
       "id": "chakra-marathon",
@@ -140,7 +143,8 @@
         "narrated": false
       },
       "youtubeHandle": "@ChakraPuzzle",
-      "youtubeTokenSecret": "YT_TOKEN_CHAKRA_PUZZLE"
+      "youtubeTokenSecret": "YT_TOKEN_CHAKRA_PUZZLE",
+      "metaSecretPrefix": "META_CHAKRA"
     },
     {
       "id": "dharm-sankat",
@@ -160,7 +164,8 @@
         "narrated": true
       },
       "youtubeHandle": "@EpicBharatSaga",
-      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA"
+      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA",
+      "metaSecretPrefix": "META_EBS"
     },
     {
       "id": "dharm-sankat-long",
@@ -180,7 +185,8 @@
         "narrated": true
       },
       "youtubeHandle": "@EpicBharatSaga",
-      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA"
+      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA",
+      "metaSecretPrefix": "META_EBS"
     },
     {
       "id": "kaun-hoon-main",
@@ -200,7 +206,8 @@
         "narrated": true
       },
       "youtubeHandle": "@DigitalImmortals",
-      "youtubeTokenSecret": "YT_TOKEN_DIGITAL_IMMORTALS"
+      "youtubeTokenSecret": "YT_TOKEN_DIGITAL_IMMORTALS",
+      "metaSecretPrefix": "META_DI"
     },
     {
       "id": "ebs-season-long",
@@ -220,7 +227,8 @@
         "narrated": true
       },
       "youtubeHandle": "@EpicBharatSaga",
-      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA"
+      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA",
+      "metaSecretPrefix": "META_EBS"
     },
     {
       "id": "kpc-championship",
@@ -240,7 +248,8 @@
         "narrated": false
       },
       "youtubeHandle": "@KaaliPeeliChase",
-      "youtubeTokenSecret": "YT_TOKEN_KAALI_PEELI_CHASE"
+      "youtubeTokenSecret": "YT_TOKEN_KAALI_PEELI_CHASE",
+      "metaSecretPrefix": "META_KPC"
     },
     {
       "id": "liar-lineup",
@@ -262,7 +271,8 @@
         "narrated": false
       },
       "youtubeHandle": "@JasoosBhaiCases",
-      "youtubeTokenSecret": "YT_TOKEN_LIAR_LINEUP"
+      "youtubeTokenSecret": "YT_TOKEN_LIAR_LINEUP",
+      "metaSecretPrefix": "META_LIAR_LINEUP"
     },
     {
       "id": "dimaag-lock",
@@ -283,7 +293,8 @@
         "narrated": false
       },
       "youtubeHandle": "@DimaagLock",
-      "youtubeTokenSecret": "YT_TOKEN_DIMAAG_LOCK"
+      "youtubeTokenSecret": "YT_TOKEN_DIMAAG_LOCK",
+      "metaSecretPrefix": "META_DIMAAG_LOCK"
     },
     {
       "id": "alltrainreels",
@@ -303,7 +314,8 @@
         "narrated": true
       },
       "youtubeHandle": "@AllTrainReels",
-      "youtubeTokenSecret": "YT_TOKEN_ALLTRAINREELS"
+      "youtubeTokenSecret": "YT_TOKEN_ALLTRAINREELS",
+      "metaSecretPrefix": "META_ALLTRAINREELS"
     },
     {
       "id": "indian-horror-tapes",
@@ -323,7 +335,8 @@
         "narrated": true
       },
       "youtubeHandle": "@IndianHorrorTapes",
-      "youtubeTokenSecret": "YT_TOKEN_INDIAN_HORROR_TAPES"
+      "youtubeTokenSecret": "YT_TOKEN_INDIAN_HORROR_TAPES",
+      "metaSecretPrefix": "META_INDIAN_HORROR_TAPES"
     },
     {
       "id": "bachke-dikhao",
@@ -343,7 +356,8 @@
         "narrated": true
       },
       "youtubeHandle": "@BachkeDikhao",
-      "youtubeTokenSecret": "YT_TOKEN_BACHKE_DIKHAO"
+      "youtubeTokenSecret": "YT_TOKEN_BACHKE_DIKHAO",
+      "metaSecretPrefix": "META_BACHKE_DIKHAO"
     },
     {
       "id": "unpaper-short",
@@ -364,7 +378,8 @@
         "narrated": true
       },
       "youtubeHandle": "@Unpaper",
-      "youtubeTokenSecret": "YT_TOKEN_UNPAPER_SHORT"
+      "youtubeTokenSecret": "YT_TOKEN_UNPAPER_SHORT",
+      "metaSecretPrefix": "META_UNPAPER_SHORT"
     },
     {
       "id": "breaking-desk",
@@ -385,7 +400,8 @@
         "narrated": true
       },
       "youtubeHandle": "@BreakingDeskNews",
-      "youtubeTokenSecret": "YT_TOKEN_BREAKING_DESK"
+      "youtubeTokenSecret": "YT_TOKEN_BREAKING_DESK",
+      "metaSecretPrefix": "META_BREAKING_DESK"
     },
     {
       "id": "versus-split",
@@ -406,7 +422,8 @@
         "narrated": true
       },
       "youtubeHandle": "@VersusSplitClash",
-      "youtubeTokenSecret": "YT_TOKEN_VERSUS_SPLIT"
+      "youtubeTokenSecret": "YT_TOKEN_VERSUS_SPLIT",
+      "metaSecretPrefix": "META_VERSUS_SPLIT"
     },
     {
       "id": "ai-free-hindi",
@@ -426,7 +443,8 @@
         "narrated": true
       },
       "youtubeHandle": "@AIFreeHindi",
-      "youtubeTokenSecret": "YT_TOKEN_AI_FREE_HINDI"
+      "youtubeTokenSecret": "YT_TOKEN_AI_FREE_HINDI",
+      "metaSecretPrefix": "META_AI_FREE_HINDI"
     },
     {
       "id": "mindnest-hi",
@@ -446,7 +464,8 @@
         "narrated": true
       },
       "youtubeHandle": "@HindiMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_HI"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_HI",
+      "metaSecretPrefix": "META_MINDNEST_HI"
     },
     {
       "id": "mindnest-es",
@@ -466,7 +485,8 @@
         "narrated": true
       },
       "youtubeHandle": "@SpanishMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_ES"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_ES",
+      "metaSecretPrefix": "META_MINDNEST_ES"
     },
     {
       "id": "mindnest-ar",
@@ -486,7 +506,8 @@
         "narrated": true
       },
       "youtubeHandle": "@ArabicMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_AR"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_AR",
+      "metaSecretPrefix": "META_MINDNEST_AR"
     },
     {
       "id": "mindnest-de",
@@ -506,7 +527,8 @@
         "narrated": true
       },
       "youtubeHandle": "@GermanMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_DE"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_DE",
+      "metaSecretPrefix": "META_MINDNEST_DE"
     },
     {
       "id": "mindnest-ja",
@@ -526,7 +548,8 @@
         "narrated": true
       },
       "youtubeHandle": "@JapaneseMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_JA"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_JA",
+      "metaSecretPrefix": "META_MINDNEST_JA"
     },
     {
       "id": "mindnest-ko",
@@ -546,7 +569,8 @@
         "narrated": true
       },
       "youtubeHandle": "@KoreanMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_KO"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_KO",
+      "metaSecretPrefix": "META_MINDNEST_KO"
     },
     {
       "id": "mindnest-fil",
@@ -566,7 +590,8 @@
         "narrated": true
       },
       "youtubeHandle": "@FilipinoMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_FIL"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_FIL",
+      "metaSecretPrefix": "META_MINDNEST_FIL"
     },
     {
       "id": "mindnest-en",
@@ -586,7 +611,8 @@
         "narrated": true
       },
       "youtubeHandle": "@EnglishMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_EN"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_EN",
+      "metaSecretPrefix": "META_MINDNEST_EN"
     },
     {
       "id": "mindnest-pt",
@@ -606,7 +632,8 @@
         "narrated": true
       },
       "youtubeHandle": "@PortugueseMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_PT"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_PT",
+      "metaSecretPrefix": "META_MINDNEST_PT"
     },
     {
       "id": "mindnest-fr",
@@ -626,7 +653,8 @@
         "narrated": true
       },
       "youtubeHandle": "@FrenchMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_FR"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_FR",
+      "metaSecretPrefix": "META_MINDNEST_FR"
     },
     {
       "id": "mindnest-vi",
@@ -646,7 +674,8 @@
         "narrated": true
       },
       "youtubeHandle": "@VietnameseMindNestTales",
-      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_VI"
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_VI",
+      "metaSecretPrefix": "META_MINDNEST_VI"
     }
   ]
 }
