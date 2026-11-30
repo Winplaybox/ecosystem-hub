@@ -71,9 +71,18 @@ export function publicRepos(registry) {
 async function main() {
   const registry = JSON.parse(fs.readFileSync(new URL("../registry.json", import.meta.url), "utf8"));
   let bad = 0;
+  const mustExist = new Set([
+    ...registry.shared.filter((r) => r.visibility === "public").map((r) => r.repo),
+    ...registry.channels.filter((c) => c.status !== "legacy").map((c) => c.repo),
+  ]);
   for (const repo of publicRepos(registry)) {
     const meta = await gh(`repos/${repo}`);
-    if (!meta) { console.log(`- ${repo}: not created yet`); continue; }
+    if (!meta) {
+      // A 404 is either "not created yet" or private (hidden from this token). Only legacy channels may be missing.
+      if (mustExist.has(repo)) { console.log(`✗ ${repo}: not visible (private or missing)`); bad++; }
+      else console.log(`- ${repo}: not visible yet (fine while its channels are legacy)`);
+      continue;
+    }
     if (meta.private) { console.log(`✗ ${repo}: registry says public, GitHub says private`); bad++; continue; }
     const dir = await gh(`repos/${repo}/contents/.github/workflows?ref=${meta.default_branch}`);
     const files = (dir ?? []).filter((f) => /\.ya?ml$/.test(f.name));

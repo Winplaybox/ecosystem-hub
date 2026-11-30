@@ -44,3 +44,24 @@ test("registry lists every channel once, in a known style, and only public repos
   assert.ok(repos.includes("Winplaybox/channel-chakra-puzzle"));
   assert.ok(!repos.includes("Winplaybox/video-core"));
 });
+
+test("secrets via index notation, nested expressions and secrets: inherit count as secret use", () => {
+  const base = `on: pull_request\npermissions: {contents: read}\njobs:\n  a:\n    steps:\n      - run: echo X\n`;
+  assert.deepEqual(lintWorkflow(base.replace("X", "${{ secrets['YT'] }}")), ["uses secrets and runs on pull_request"]);
+  assert.deepEqual(lintWorkflow(base.replace("X", "${{ format('{0}', secrets.YT) }}")), ["uses secrets and runs on pull_request"]);
+  const inherit = `on: pull_request\npermissions: {contents: read}\njobs:\n  a:\n    uses: o/r/.github/workflows/x.yml@v1\n    secrets: inherit\n`;
+  assert.deepEqual(lintWorkflow(inherit), ["uses secrets and runs on pull_request"]);
+});
+
+test("tracing is found in run scripts and shells, not in comments", () => {
+  const wf = (step) => `on: workflow_dispatch\npermissions: {contents: read}\njobs:\n  a:\n    steps:\n${step}`;
+  assert.deepEqual(lintWorkflow(wf("      - run: set -x\n")), ["uses set -x / bash -x (can echo secrets)"]);
+  assert.deepEqual(lintWorkflow(wf("      - run: echo hi\n        shell: bash -x {0}\n")), ["uses set -x / bash -x (can echo secrets)"]);
+  assert.deepEqual(lintWorkflow(`# never use bash -x here\n${wf("      - run: echo hi # not set -x\n")}`), []);
+});
+
+test("cache/save is checked and !exclusions are ignored", () => {
+  const wf = (uses, path) => `on: workflow_dispatch\npermissions: {contents: read}\njobs:\n  a:\n    steps:\n      - uses: ${uses}\n        with:\n          path: |\n            ${path.join("\n            ")}\n`;
+  assert.deepEqual(lintWorkflow(wf("actions/cache/save@v4", ["node_modules"])), ['job a: actions/cache/save of "node_modules" can leak private code']);
+  assert.deepEqual(lintWorkflow(wf("actions/upload-artifact@v4", ["out/", "!out/node_modules"])), []);
+});
