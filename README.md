@@ -33,6 +33,18 @@ npm ci && npm test
 GITHUB_TOKEN=$(gh auth token) npm run audit
 ```
 
+## Config (secrets and variables)
+
+`config.json` is the single source of truth for every Actions secret and variable name in winplaybox-YT: purpose, consumer repos and the lifecycle stage that needs it (`now`, `shadow`, `live`). Values never go in this repo. Each one is set once at org level.
+
+`config-audit.yml` runs daily (schedule and manual only) with the read-only `HUB_CONFIG_AUDIT_TOKEN` (Secrets, Variables and Metadata read). It lists names, never values, and fails when:
+
+- a name a repo needs right now is missing at org level;
+- an org secret is not shared with a consumer repo, or is not in `config.json`;
+- a repo sets its own copy of a secret or variable (drift).
+
+`npm test` checks `config.json` against `registry.json` on every PR.
+
 ## Registry status
 
 `legacy` (still published by Remotion) → `shadow` (new repo renders in `PUBLISH_MODE=dry`) → `live` → `migrated`.
