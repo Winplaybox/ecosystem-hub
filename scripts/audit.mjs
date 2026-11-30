@@ -17,7 +17,7 @@ function triggers(on) {
   return Object.keys(on ?? {});
 }
 
-const TRACE = /(^|[;&|(\s])(set\s+-[a-z]*x|bash\s+-[a-z]*x)/;
+const TRACE = /(^|[;&|(\s/])(set\s+-[a-z]*x|(ba)?sh\s+-[a-z]*x)/;
 function traces(wf) {
   const shells = [wf?.defaults?.run?.shell];
   const scripts = [];

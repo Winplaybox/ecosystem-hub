@@ -57,6 +57,7 @@ test("tracing is found in run scripts and shells, not in comments", () => {
   const wf = (step) => `on: workflow_dispatch\npermissions: {contents: read}\njobs:\n  a:\n    steps:\n${step}`;
   assert.deepEqual(lintWorkflow(wf("      - run: set -x\n")), ["uses set -x / bash -x (can echo secrets)"]);
   assert.deepEqual(lintWorkflow(wf("      - run: echo hi\n        shell: bash -x {0}\n")), ["uses set -x / bash -x (can echo secrets)"]);
+  assert.deepEqual(lintWorkflow(wf("      - run: echo hi\n        shell: /usr/bin/bash -x {0}\n")), ["uses set -x / bash -x (can echo secrets)"]);
   assert.deepEqual(lintWorkflow(`# never use bash -x here\n${wf("      - run: echo hi # not set -x\n")}`), []);
 });
 
