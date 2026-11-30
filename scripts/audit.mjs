@@ -4,7 +4,11 @@ import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
 
 const UNTRUSTED = ["pull_request", "pull_request_target", "issue_comment", "workflow_run"];
-const SECRET = /\$\{\{\s*secrets\.(?!GITHUB_TOKEN\b)/;
+const EXPR = /\$\{\{([\s\S]*?)\}\}/g;
+const SECRET = /\bsecrets\b(?!\s*\.\s*GITHUB_TOKEN\b)/;
+const usesSecrets = (text, wf) =>
+  [...text.matchAll(EXPR)].some((m) => SECRET.test(m[1])) ||
+  Object.values(wf?.jobs ?? {}).some((j) => j?.secrets === "inherit");
 const PRIVATE_PATHS = /(^|\/)(node_modules|\.private|bundle|build|dist)(\/|$)/;
 
 function triggers(on) {
