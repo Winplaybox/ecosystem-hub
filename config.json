@@ -1,0 +1,1150 @@
+{
+  "$comment": "Single source of truth for winplaybox-YT Actions config. Names only, never values. Every entry is set once at org level; repo-level copies are drift. Checked daily by scripts/config-audit.mjs.",
+  "org": "winplaybox-YT",
+  "importedFrom": "Winplaybox/Remotion@086e147ff86157f31dd94cba13de31d468cb11b3",
+  "requiredWhen": {
+    "now": "always",
+    "shadow": "a consumer repo has a channel in shadow, live or migrated",
+    "live": "a consumer repo has a channel in live or migrated"
+  },
+  "secrets": [
+    {
+      "name": "WINPLAYBOX_PRIVATE_TOKEN",
+      "purpose": "Read private video-core/style-* at pinned refs; post video-actions/check statuses",
+      "required": "now",
+      "repos": [
+        "winplaybox-YT/video-actions"
+      ]
+    },
+    {
+      "name": "HUB_CONFIG_AUDIT_TOKEN",
+      "purpose": "Read-only listing of org and repo secret/variable NAMES for config-audit.yml; never values",
+      "required": "now",
+      "repos": [
+        "winplaybox-YT/ecosystem-hub"
+      ]
+    },
+    {
+      "name": "YT_CLIENT_SECRET_JSON",
+      "purpose": "Google OAuth client for the main GCP project (YouTube upload)",
+      "required": "live",
+      "repos": "channels"
+    },
+    {
+      "name": "GEMINI_API_KEY",
+      "purpose": "Scripts, art and Gemini TTS",
+      "required": "shadow",
+      "repos": "channels"
+    },
+    {
+      "name": "HF_TOKEN",
+      "purpose": "Hugging Face models (WhisperX alignment)",
+      "required": "shadow",
+      "repos": "channels"
+    },
+    {
+      "name": "SUPABASE_URL",
+      "purpose": "Shared publish ledger",
+      "required": "shadow",
+      "repos": "channels"
+    },
+    {
+      "name": "SUPABASE_SERVICE_ROLE_KEY",
+      "purpose": "Shared publish ledger",
+      "required": "shadow",
+      "repos": "channels"
+    },
+    {
+      "name": "TELEGRAM_BOT_TOKEN",
+      "purpose": "Run alerts to the admin chat",
+      "required": "shadow",
+      "repos": "channels"
+    },
+    {
+      "name": "PINTEREST_APP_ID",
+      "purpose": "Pinterest app (cross-posting)",
+      "required": "live",
+      "repos": "channels"
+    },
+    {
+      "name": "PINTEREST_APP_SECRET",
+      "purpose": "Pinterest app (cross-posting)",
+      "required": "live",
+      "repos": "channels"
+    },
+    {
+      "name": "META_ALLTRAINREELS_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-alltrainreels"
+      ]
+    },
+    {
+      "name": "META_ALLTRAINREELS_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-alltrainreels"
+      ]
+    },
+    {
+      "name": "META_ALLTRAINREELS_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-alltrainreels"
+      ]
+    },
+    {
+      "name": "META_CHAKRA_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-chakra-puzzle"
+      ]
+    },
+    {
+      "name": "META_CHAKRA_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-chakra-puzzle"
+      ]
+    },
+    {
+      "name": "META_CHAKRA_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-chakra-puzzle"
+      ]
+    },
+    {
+      "name": "META_DIMAAG_LOCK_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dimaag-lock"
+      ]
+    },
+    {
+      "name": "META_DIMAAG_LOCK_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dimaag-lock"
+      ]
+    },
+    {
+      "name": "META_DIMAAG_LOCK_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dimaag-lock"
+      ]
+    },
+    {
+      "name": "META_DI_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaun-hoon-main"
+      ]
+    },
+    {
+      "name": "META_DI_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaun-hoon-main"
+      ]
+    },
+    {
+      "name": "META_DI_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaun-hoon-main"
+      ]
+    },
+    {
+      "name": "META_EBS_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dharm-sankat",
+        "winplaybox-YT/channel-epicbharatsaga"
+      ]
+    },
+    {
+      "name": "META_EBS_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dharm-sankat",
+        "winplaybox-YT/channel-epicbharatsaga"
+      ]
+    },
+    {
+      "name": "META_EBS_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dharm-sankat",
+        "winplaybox-YT/channel-epicbharatsaga"
+      ]
+    },
+    {
+      "name": "META_INDIAN_HORROR_TAPES_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-indian-horror-tapes"
+      ]
+    },
+    {
+      "name": "META_INDIAN_HORROR_TAPES_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-indian-horror-tapes"
+      ]
+    },
+    {
+      "name": "META_INDIAN_HORROR_TAPES_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-indian-horror-tapes"
+      ]
+    },
+    {
+      "name": "META_KPC_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaali-peeli-chase"
+      ]
+    },
+    {
+      "name": "META_KPC_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaali-peeli-chase"
+      ]
+    },
+    {
+      "name": "META_KPC_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaali-peeli-chase"
+      ]
+    },
+    {
+      "name": "META_LIAR_LINEUP_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-jasoos-bhai"
+      ]
+    },
+    {
+      "name": "META_LIAR_LINEUP_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-jasoos-bhai"
+      ]
+    },
+    {
+      "name": "META_LIAR_LINEUP_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-jasoos-bhai"
+      ]
+    },
+    {
+      "name": "META_UNPAPER_SHORT_IG_USER_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-unpaper"
+      ]
+    },
+    {
+      "name": "META_UNPAPER_SHORT_PAGE_ID",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-unpaper"
+      ]
+    },
+    {
+      "name": "META_UNPAPER_SHORT_PAGE_TOKEN",
+      "purpose": "Facebook/Instagram cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-unpaper"
+      ]
+    },
+    {
+      "name": "PINTEREST_CHAKRA_BOARD_ID",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-chakra-puzzle"
+      ]
+    },
+    {
+      "name": "PINTEREST_CHAKRA_REFRESH_TOKEN",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-chakra-puzzle"
+      ]
+    },
+    {
+      "name": "PINTEREST_DIMAAG_LOCK_BOARD_ID",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dimaag-lock"
+      ]
+    },
+    {
+      "name": "PINTEREST_DIMAAG_LOCK_REFRESH_TOKEN",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dimaag-lock"
+      ]
+    },
+    {
+      "name": "PINTEREST_EBS_BOARD_ID",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dharm-sankat",
+        "winplaybox-YT/channel-epicbharatsaga"
+      ]
+    },
+    {
+      "name": "PINTEREST_EBS_REFRESH_TOKEN",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dharm-sankat",
+        "winplaybox-YT/channel-epicbharatsaga"
+      ]
+    },
+    {
+      "name": "PINTEREST_KPC_BOARD_ID",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaali-peeli-chase"
+      ]
+    },
+    {
+      "name": "PINTEREST_KPC_REFRESH_TOKEN",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaali-peeli-chase"
+      ]
+    },
+    {
+      "name": "PINTEREST_LIAR_LINEUP_BOARD_ID",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-jasoos-bhai"
+      ]
+    },
+    {
+      "name": "PINTEREST_LIAR_LINEUP_REFRESH_TOKEN",
+      "purpose": "Pinterest cross-posting",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-jasoos-bhai"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_AI_FREE_HINDI",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-ai-free-hindi"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_ALLTRAINREELS",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-alltrainreels"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_ALLTRAINREELS_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-alltrainreels"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_BACHKE_DIKHAO",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-bachke-dikhao"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_BACHKE_DIKHAO_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-bachke-dikhao"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_BREAKING_DESK",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-breaking-desk"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_CHAKRA_PUZZLE",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-chakra-puzzle"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_DIGITAL_IMMORTALS",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaun-hoon-main"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_DIGITAL_IMMORTALS_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaun-hoon-main"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_DIMAAG_LOCK",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dimaag-lock"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_DIMAAG_LOCK_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dimaag-lock"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_EPICBHARATSAGA",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dharm-sankat",
+        "winplaybox-YT/channel-epicbharatsaga"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_EPICBHARATSAGA_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-dharm-sankat",
+        "winplaybox-YT/channel-epicbharatsaga"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_INDIAN_HORROR_TAPES",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-indian-horror-tapes"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_INDIAN_HORROR_TAPES_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-indian-horror-tapes"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_KAALI_PEELI_CHASE",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-kaali-peeli-chase"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_LIAR_LINEUP",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-jasoos-bhai"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_LIAR_LINEUP_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-jasoos-bhai"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_AR",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_AR_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_DE",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_DE_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_EN",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_EN_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_ES",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_ES_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_FIL",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_FIL_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_FR",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_FR_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_HI",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_HI_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_JA",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_JA_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_KO",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_KO_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_PT",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_PT_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_VI",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_MINDNEST_VI_CLIENT",
+      "purpose": "YouTube OAuth client for this channel's GCP project",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_UNPAPER_SHORT",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-unpaper"
+      ]
+    },
+    {
+      "name": "YT_TOKEN_VERSUS_SPLIT",
+      "purpose": "YouTube refresh token",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-versus-split"
+      ]
+    },
+    {
+      "name": "META_BACHKE_DIKHAO_PAGE_ID",
+      "purpose": "Bachke Dikhao: Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-bachke-dikhao"
+      ]
+    },
+    {
+      "name": "META_BACHKE_DIKHAO_IG_USER_ID",
+      "purpose": "Bachke Dikhao: Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-bachke-dikhao"
+      ]
+    },
+    {
+      "name": "META_BACHKE_DIKHAO_PAGE_TOKEN",
+      "purpose": "Bachke Dikhao: Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-bachke-dikhao"
+      ]
+    },
+    {
+      "name": "META_BREAKING_DESK_PAGE_ID",
+      "purpose": "Breaking Desk: Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-breaking-desk"
+      ]
+    },
+    {
+      "name": "META_BREAKING_DESK_IG_USER_ID",
+      "purpose": "Breaking Desk: Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-breaking-desk"
+      ]
+    },
+    {
+      "name": "META_BREAKING_DESK_PAGE_TOKEN",
+      "purpose": "Breaking Desk: Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-breaking-desk"
+      ]
+    },
+    {
+      "name": "META_VERSUS_SPLIT_PAGE_ID",
+      "purpose": "Versus Split: Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-versus-split"
+      ]
+    },
+    {
+      "name": "META_VERSUS_SPLIT_IG_USER_ID",
+      "purpose": "Versus Split: Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-versus-split"
+      ]
+    },
+    {
+      "name": "META_VERSUS_SPLIT_PAGE_TOKEN",
+      "purpose": "Versus Split: Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-versus-split"
+      ]
+    },
+    {
+      "name": "META_AI_FREE_HINDI_PAGE_ID",
+      "purpose": "AI Free Hindi: Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-ai-free-hindi"
+      ]
+    },
+    {
+      "name": "META_AI_FREE_HINDI_IG_USER_ID",
+      "purpose": "AI Free Hindi: Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-ai-free-hindi"
+      ]
+    },
+    {
+      "name": "META_AI_FREE_HINDI_PAGE_TOKEN",
+      "purpose": "AI Free Hindi: Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-ai-free-hindi"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_HI_PAGE_ID",
+      "purpose": "MindNest Tales (Hindi): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_HI_IG_USER_ID",
+      "purpose": "MindNest Tales (Hindi): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_HI_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Hindi): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_ES_PAGE_ID",
+      "purpose": "MindNest Tales (Spanish): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_ES_IG_USER_ID",
+      "purpose": "MindNest Tales (Spanish): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_ES_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Spanish): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_AR_PAGE_ID",
+      "purpose": "MindNest Tales (Arabic): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_AR_IG_USER_ID",
+      "purpose": "MindNest Tales (Arabic): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_AR_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Arabic): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_DE_PAGE_ID",
+      "purpose": "MindNest Tales (German): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_DE_IG_USER_ID",
+      "purpose": "MindNest Tales (German): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_DE_PAGE_TOKEN",
+      "purpose": "MindNest Tales (German): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_JA_PAGE_ID",
+      "purpose": "MindNest Tales (Japanese): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_JA_IG_USER_ID",
+      "purpose": "MindNest Tales (Japanese): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_JA_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Japanese): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_KO_PAGE_ID",
+      "purpose": "MindNest Tales (Korean): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_KO_IG_USER_ID",
+      "purpose": "MindNest Tales (Korean): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_KO_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Korean): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FIL_PAGE_ID",
+      "purpose": "MindNest Tales (Filipino): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FIL_IG_USER_ID",
+      "purpose": "MindNest Tales (Filipino): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FIL_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Filipino): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_EN_PAGE_ID",
+      "purpose": "MindNest Tales (English): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_EN_IG_USER_ID",
+      "purpose": "MindNest Tales (English): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_EN_PAGE_TOKEN",
+      "purpose": "MindNest Tales (English): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_PT_PAGE_ID",
+      "purpose": "MindNest Tales (Portuguese): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_PT_IG_USER_ID",
+      "purpose": "MindNest Tales (Portuguese): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_PT_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Portuguese): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FR_PAGE_ID",
+      "purpose": "MindNest Tales (French): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FR_IG_USER_ID",
+      "purpose": "MindNest Tales (French): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_FR_PAGE_TOKEN",
+      "purpose": "MindNest Tales (French): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_VI_PAGE_ID",
+      "purpose": "MindNest Tales (Vietnamese): Facebook Page id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_VI_IG_USER_ID",
+      "purpose": "MindNest Tales (Vietnamese): Instagram professional account id",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    },
+    {
+      "name": "META_MINDNEST_VI_PAGE_TOKEN",
+      "purpose": "MindNest Tales (Vietnamese): Page access token (IG + FB posting)",
+      "required": "live",
+      "repos": [
+        "winplaybox-YT/channel-mindnest-tales"
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "PUBLISH_MODE",
+      "purpose": "Global kill switch: dry renders and QA only, live uploads. Rollback = set to dry.",
+      "value": "dry",
+      "repos": "public"
+    },
+    {
+      "name": "GEMINI_MODEL",
+      "purpose": "Text model for scripts",
+      "repos": "channels"
+    },
+    {
+      "name": "GEMINI_TTS_MODEL",
+      "purpose": "Gemini TTS model",
+      "repos": "channels"
+    },
+    {
+      "name": "GEMINI_IMAGE_MODEL",
+      "purpose": "Image model for art",
+      "repos": "channels"
+    },
+    {
+      "name": "EDGE_TTS_VOICE",
+      "purpose": "Default Edge TTS voice",
+      "repos": "channels"
+    },
+    {
+      "name": "WHISPER_MODEL",
+      "purpose": "WhisperX model size",
+      "repos": "channels"
+    },
+    {
+      "name": "TG_ADMIN_ID",
+      "purpose": "Telegram chat that receives alerts",
+      "repos": "channels"
+    },
+    {
+      "name": "SOCIAL_GAP_MIN",
+      "purpose": "Minutes between cross-posts",
+      "repos": "channels"
+    },
+    {
+      "name": "RETENTION_DAYS",
+      "purpose": "Days to keep rendered outputs",
+      "repos": "channels"
+    },
+    {
+      "name": "META_RETENTION_DAYS",
+      "purpose": "Days to keep Meta upload records",
+      "repos": "channels"
+    },
+    {
+      "name": "GH_MODELS_MODEL",
+      "purpose": "GitHub Models fallback model",
+      "repos": "channels"
+    }
+  ],
+  "replaced": {
+    "LIVE_*, START_*, AUTO_PUBLISH": "registry.json channel status + PUBLISH_MODE",
+    "SHORTS_RUNNER, CI_RENDER_FALLBACK": "video-actions render-publish.yml",
+    "EBS_ALLOW_SILENT, UNPAPER_ENGAGE_ENABLED": "channel repo config files"
+  },
+  "notMigrated": {
+    "names": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_REGION",
+      "AWS_SECRET_ACCESS_KEY",
+      "OVD_WORKER_KEY",
+      "YOUTUBE_COOKIES_B64",
+      "BOT_PUBLIC_URL",
+      "OVD_WORKER_URL"
+    ],
+    "why": "Telegram bot / downloader infra in Winplaybox/Remotion, not part of video publishing"
+  }
+}

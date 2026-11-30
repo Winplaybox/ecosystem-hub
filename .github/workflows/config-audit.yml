@@ -1,0 +1,23 @@
+name: config-audit
+# Daily check of org Actions secret/variable NAMES against config.json. Values are never read or printed.
+# Only schedule + manual runs: the token never reaches pull-request code.
+on:
+  schedule:
+    - cron: "45 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  config:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci --no-audit --no-fund
+      - name: Audit org config
+        run: node scripts/config-audit.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.HUB_CONFIG_AUDIT_TOKEN }}
