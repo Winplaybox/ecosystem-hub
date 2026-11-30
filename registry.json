@@ -1,0 +1,652 @@
+{
+  "$comment": "Imported read-only from Winplaybox/Remotion channels/channels.ts. status: legacy = still published by Remotion; shadow = new repo renders in PUBLISH_MODE=dry; live = new repo publishes; migrated = old entry retired.",
+  "importedFrom": "Winplaybox/Remotion@086e147ff86157f31dd94cba13de31d468cb11b3",
+  "shared": [
+    {
+      "repo": "Winplaybox/video-core",
+      "visibility": "private"
+    },
+    {
+      "repo": "Winplaybox/video-actions",
+      "visibility": "public"
+    },
+    {
+      "repo": "Winplaybox/ecosystem-hub",
+      "visibility": "public"
+    }
+  ],
+  "styles": [
+    {
+      "id": "style-divine-painted",
+      "repo": "Winplaybox/style-divine-painted",
+      "rank": 1
+    },
+    {
+      "id": "style-storybook",
+      "repo": "Winplaybox/style-storybook",
+      "rank": 2
+    },
+    {
+      "id": "style-neon-arcade",
+      "repo": "Winplaybox/style-neon-arcade",
+      "rank": 3
+    },
+    {
+      "id": "style-kinetic-explainer",
+      "repo": "Winplaybox/style-kinetic-explainer",
+      "rank": 4
+    },
+    {
+      "id": "style-vhs-tapes",
+      "repo": "Winplaybox/style-vhs-tapes",
+      "rank": 5
+    },
+    {
+      "id": "style-stickman-survival",
+      "repo": "Winplaybox/style-stickman-survival",
+      "rank": 6
+    },
+    {
+      "id": "style-rail-doc",
+      "repo": "Winplaybox/style-rail-doc",
+      "rank": 7
+    },
+    {
+      "id": "style-toon-3d",
+      "repo": "Winplaybox/style-toon-3d",
+      "rank": 8
+    }
+  ],
+  "channels": [
+    {
+      "id": "chakra-puzzle",
+      "name": "Chakra Puzzle",
+      "repo": "Winplaybox/channel-chakra-puzzle",
+      "style": "style-neon-arcade",
+      "wave": 0,
+      "status": "legacy",
+      "legacy": {
+        "composition": "ChakraPuzzle",
+        "startDate": "2026-11-08",
+        "slots": [
+          "06:30",
+          "08:30",
+          "19:30"
+        ],
+        "autoPublish": true,
+        "longForm": false,
+        "narrated": false
+      },
+      "youtubeHandle": "@ChakraPuzzle",
+      "youtubeTokenSecret": "YT_TOKEN_CHAKRA_PUZZLE"
+    },
+    {
+      "id": "kaali-peeli-chase",
+      "name": "Kaali Peeli Chase",
+      "repo": "Winplaybox/channel-kaali-peeli-chase",
+      "style": "style-neon-arcade",
+      "wave": 1,
+      "status": "legacy",
+      "legacy": {
+        "composition": "KaaliPeeliChase",
+        "startDate": "2026-11-08",
+        "slots": [
+          "07:00",
+          "09:00",
+          "20:00"
+        ],
+        "autoPublish": true,
+        "longForm": false,
+        "narrated": false
+      },
+      "youtubeHandle": "@KaaliPeeliChase",
+      "youtubeTokenSecret": "YT_TOKEN_KAALI_PEELI_CHASE"
+    },
+    {
+      "id": "epicbharatsaga",
+      "name": "EpicBharatSaga",
+      "repo": "Winplaybox/channel-epicbharatsaga",
+      "style": "style-divine-painted",
+      "wave": 2,
+      "status": "legacy",
+      "legacy": {
+        "composition": "EpicBharatSaga",
+        "startDate": "2026-11-10",
+        "slots": [
+          "19:00"
+        ],
+        "autoPublish": true,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@EpicBharatSaga",
+      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA"
+    },
+    {
+      "id": "chakra-marathon",
+      "name": "Chakra Puzzle Marathon",
+      "repo": "Winplaybox/channel-chakra-puzzle",
+      "style": "style-neon-arcade",
+      "wave": 0,
+      "status": "legacy",
+      "legacy": {
+        "composition": "ChakraMarathon",
+        "startDate": "2026-11-11",
+        "slots": [
+          "18:30"
+        ],
+        "autoPublish": true,
+        "longForm": true,
+        "narrated": false
+      },
+      "youtubeHandle": "@ChakraPuzzle",
+      "youtubeTokenSecret": "YT_TOKEN_CHAKRA_PUZZLE"
+    },
+    {
+      "id": "dharm-sankat",
+      "name": "Dharm Sankat (EpicBharatSaga)",
+      "repo": "Winplaybox/channel-dharm-sankat",
+      "style": "style-divine-painted",
+      "wave": 2,
+      "status": "legacy",
+      "legacy": {
+        "composition": "EpicBharatSaga",
+        "startDate": "2026-11-16",
+        "slots": [
+          "08:30"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@EpicBharatSaga",
+      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA"
+    },
+    {
+      "id": "dharm-sankat-long",
+      "name": "Dharm Sankat — Weekly (long)",
+      "repo": "Winplaybox/channel-dharm-sankat",
+      "style": "style-divine-painted",
+      "wave": 2,
+      "status": "legacy",
+      "legacy": {
+        "composition": "EpicBharatSagaLong",
+        "startDate": "2026-11-22",
+        "slots": [
+          "18:30"
+        ],
+        "autoPublish": false,
+        "longForm": true,
+        "narrated": true
+      },
+      "youtubeHandle": "@EpicBharatSaga",
+      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA"
+    },
+    {
+      "id": "kaun-hoon-main",
+      "name": "Kaun Hoon Main? (Digital Immortals)",
+      "repo": "Winplaybox/channel-kaun-hoon-main",
+      "style": "style-divine-painted",
+      "wave": 3,
+      "status": "legacy",
+      "legacy": {
+        "composition": "EpicBharatSaga",
+        "startDate": "2026-11-17",
+        "slots": [
+          "13:30"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@DigitalImmortals",
+      "youtubeTokenSecret": "YT_TOKEN_DIGITAL_IMMORTALS"
+    },
+    {
+      "id": "ebs-season-long",
+      "name": "EpicBharatSaga Season (long)",
+      "repo": "Winplaybox/channel-epicbharatsaga",
+      "style": "style-divine-painted",
+      "wave": 2,
+      "status": "legacy",
+      "legacy": {
+        "composition": "EpicBharatSagaLong",
+        "startDate": "2026-11-15",
+        "slots": [
+          "11:30"
+        ],
+        "autoPublish": true,
+        "longForm": true,
+        "narrated": true
+      },
+      "youtubeHandle": "@EpicBharatSaga",
+      "youtubeTokenSecret": "YT_TOKEN_EPICBHARATSAGA"
+    },
+    {
+      "id": "kpc-championship",
+      "name": "Kaali Peeli Chase Championship",
+      "repo": "Winplaybox/channel-kaali-peeli-chase",
+      "style": "style-neon-arcade",
+      "wave": 1,
+      "status": "legacy",
+      "legacy": {
+        "composition": "KpcChampionship",
+        "startDate": "2026-11-12",
+        "slots": [
+          "18:30"
+        ],
+        "autoPublish": true,
+        "longForm": true,
+        "narrated": false
+      },
+      "youtubeHandle": "@KaaliPeeliChase",
+      "youtubeTokenSecret": "YT_TOKEN_KAALI_PEELI_CHASE"
+    },
+    {
+      "id": "liar-lineup",
+      "name": "Jasoos Bhai",
+      "repo": "Winplaybox/channel-jasoos-bhai",
+      "style": "style-neon-arcade",
+      "wave": 1,
+      "status": "legacy",
+      "legacy": {
+        "composition": "LiarLineup",
+        "startDate": "2026-11-12",
+        "slots": [
+          "07:15",
+          "13:15",
+          "20:15"
+        ],
+        "autoPublish": true,
+        "longForm": false,
+        "narrated": false
+      },
+      "youtubeHandle": "@JasoosBhaiCases",
+      "youtubeTokenSecret": "YT_TOKEN_LIAR_LINEUP"
+    },
+    {
+      "id": "dimaag-lock",
+      "name": "Dimaag Lock",
+      "repo": "Winplaybox/channel-dimaag-lock",
+      "style": "style-neon-arcade",
+      "wave": 1,
+      "status": "legacy",
+      "legacy": {
+        "composition": "CodeLock",
+        "startDate": "2026-11-10",
+        "slots": [
+          "12:30",
+          "19:30"
+        ],
+        "autoPublish": true,
+        "longForm": false,
+        "narrated": false
+      },
+      "youtubeHandle": "@DimaagLock",
+      "youtubeTokenSecret": "YT_TOKEN_DIMAAG_LOCK"
+    },
+    {
+      "id": "alltrainreels",
+      "name": "AllTrainReels",
+      "repo": "Winplaybox/channel-alltrainreels",
+      "style": "style-rail-doc",
+      "wave": 3,
+      "status": "legacy",
+      "legacy": {
+        "composition": "EpicBharatSaga",
+        "startDate": "2026-11-18",
+        "slots": [
+          "18:45"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@AllTrainReels",
+      "youtubeTokenSecret": "YT_TOKEN_ALLTRAINREELS"
+    },
+    {
+      "id": "indian-horror-tapes",
+      "name": "Indian Horror Tapes",
+      "repo": "Winplaybox/channel-indian-horror-tapes",
+      "style": "style-vhs-tapes",
+      "wave": 3,
+      "status": "legacy",
+      "legacy": {
+        "composition": "EpicBharatSaga",
+        "startDate": "2026-11-18",
+        "slots": [
+          "21:30"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@IndianHorrorTapes",
+      "youtubeTokenSecret": "YT_TOKEN_INDIAN_HORROR_TAPES"
+    },
+    {
+      "id": "bachke-dikhao",
+      "name": "Bachke Dikhao",
+      "repo": "Winplaybox/channel-bachke-dikhao",
+      "style": "style-stickman-survival",
+      "wave": 5,
+      "status": "legacy",
+      "legacy": {
+        "composition": "EpicBharatSaga",
+        "startDate": "2099-01-01",
+        "slots": [
+          "19:45"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@BachkeDikhao",
+      "youtubeTokenSecret": "YT_TOKEN_BACHKE_DIKHAO"
+    },
+    {
+      "id": "unpaper-short",
+      "name": "Unpaper",
+      "repo": "Winplaybox/channel-unpaper",
+      "style": "style-kinetic-explainer",
+      "wave": 5,
+      "status": "legacy",
+      "legacy": {
+        "composition": "UnpaperShort",
+        "startDate": "2099-01-01",
+        "slots": [
+          "09:00",
+          "19:00"
+        ],
+        "autoPublish": true,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@Unpaper",
+      "youtubeTokenSecret": "YT_TOKEN_UNPAPER_SHORT"
+    },
+    {
+      "id": "breaking-desk",
+      "name": "Breaking Desk",
+      "repo": "Winplaybox/channel-breaking-desk",
+      "style": "style-kinetic-explainer",
+      "wave": 5,
+      "status": "legacy",
+      "legacy": {
+        "composition": "BreakingDesk",
+        "startDate": "2099-01-01",
+        "slots": [
+          "08:00",
+          "18:00"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@BreakingDeskNews",
+      "youtubeTokenSecret": "YT_TOKEN_BREAKING_DESK"
+    },
+    {
+      "id": "versus-split",
+      "name": "Versus Split",
+      "repo": "Winplaybox/channel-versus-split",
+      "style": "style-kinetic-explainer",
+      "wave": 5,
+      "status": "legacy",
+      "legacy": {
+        "composition": "VersusSplit",
+        "startDate": "2099-01-01",
+        "slots": [
+          "13:00",
+          "20:00"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@VersusSplitClash",
+      "youtubeTokenSecret": "YT_TOKEN_VERSUS_SPLIT"
+    },
+    {
+      "id": "ai-free-hindi",
+      "name": "AI Free Hindi",
+      "repo": "Winplaybox/channel-ai-free-hindi",
+      "style": "style-kinetic-explainer",
+      "wave": 5,
+      "status": "legacy",
+      "legacy": {
+        "composition": "AiToolShort",
+        "startDate": "2099-01-01",
+        "slots": [
+          "13:00"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@AIFreeHindi",
+      "youtubeTokenSecret": "YT_TOKEN_AI_FREE_HINDI"
+    },
+    {
+      "id": "mindnest-hi",
+      "name": "MindNest Tales (Hindi)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2026-11-18",
+        "slots": [
+          "17:30"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@HindiMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_HI"
+    },
+    {
+      "id": "mindnest-es",
+      "name": "MindNest Tales (Spanish)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2026-11-18",
+        "slots": [
+          "16:30"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@SpanishMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_ES"
+    },
+    {
+      "id": "mindnest-ar",
+      "name": "MindNest Tales (Arabic)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2026-11-18",
+        "slots": [
+          "21:00"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@ArabicMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_AR"
+    },
+    {
+      "id": "mindnest-de",
+      "name": "MindNest Tales (German)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2026-11-18",
+        "slots": [
+          "22:30"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@GermanMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_DE"
+    },
+    {
+      "id": "mindnest-ja",
+      "name": "MindNest Tales (Japanese)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2026-11-18",
+        "slots": [
+          "15:30"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@JapaneseMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_JA"
+    },
+    {
+      "id": "mindnest-ko",
+      "name": "MindNest Tales (Korean)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2026-11-18",
+        "slots": [
+          "15:45"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@KoreanMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_KO"
+    },
+    {
+      "id": "mindnest-fil",
+      "name": "MindNest Tales (Filipino)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2026-11-18",
+        "slots": [
+          "18:15"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@FilipinoMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_FIL"
+    },
+    {
+      "id": "mindnest-en",
+      "name": "MindNest Tales (English)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2099-01-01",
+        "slots": [
+          "05:30"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@EnglishMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_EN"
+    },
+    {
+      "id": "mindnest-pt",
+      "name": "MindNest Tales (Portuguese)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2099-01-01",
+        "slots": [
+          "03:45"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@PortugueseMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_PT"
+    },
+    {
+      "id": "mindnest-fr",
+      "name": "MindNest Tales (French)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2099-01-01",
+        "slots": [
+          "21:45"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@FrenchMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_FR"
+    },
+    {
+      "id": "mindnest-vi",
+      "name": "MindNest Tales (Vietnamese)",
+      "repo": "Winplaybox/channel-mindnest-tales",
+      "style": "style-storybook",
+      "wave": 4,
+      "status": "legacy",
+      "legacy": {
+        "composition": "MindNestEpisodeV2",
+        "startDate": "2026-11-18",
+        "slots": [
+          "17:05"
+        ],
+        "autoPublish": false,
+        "longForm": false,
+        "narrated": true
+      },
+      "youtubeHandle": "@VietnameseMindNestTales",
+      "youtubeTokenSecret": "YT_TOKEN_MINDNEST_VI"
+    }
+  ]
+}

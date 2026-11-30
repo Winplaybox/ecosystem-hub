@@ -1,0 +1,77 @@
+// Lints the workflows of every public ecosystem repo against docs/PLAN.md §1.5. Exit 1 on any finding.
+import fs from "node:fs";
+import { fileURLToPath } from "node:url";
+import { parse } from "yaml";
+
+const UNTRUSTED = ["pull_request", "pull_request_target", "issue_comment", "workflow_run"];
+const SECRET = /\$\{\{\s*secrets\.(?!GITHUB_TOKEN\b)/;
+const PRIVATE_PATHS = /(^|\/)(node_modules|\.private|bundle|build|dist)(\/|$)/;
+
+function triggers(on) {
+  if (typeof on === "string") return [on];
+  if (Array.isArray(on)) return on;
+  return Object.keys(on ?? {});
+}
+
+/** Findings for one workflow file. `text` is the raw YAML. */
+export function lintWorkflow(text) {
+  const out = [];
+  let wf;
+  try { wf = parse(text); } catch (e) { return [`invalid YAML: ${e.message}`]; }
+  const on = triggers(wf?.on);
+  const usesSecrets = SECRET.test(text);
+  if (usesSecrets) {
+    for (const t of on.filter((t) => UNTRUSTED.includes(t))) out.push(`uses secrets and runs on ${t}`);
+  } else if (on.includes("pull_request_target")) {
+    out.push("runs on pull_request_target");
+  }
+  if (wf?.permissions === undefined) out.push("no top-level permissions block");
+  if (wf?.permissions === "write-all") out.push("permissions: write-all");
+  if (/^\s*set -[a-z]*x/m.test(text) || /bash -[a-z]*x/.test(text)) out.push("uses set -x / bash -x (can echo secrets)");
+  for (const [id, job] of Object.entries(wf?.jobs ?? {})) {
+    for (const step of job?.steps ?? []) {
+      if (!/actions\/(upload-artifact|cache)@/.test(step?.uses ?? "")) continue;
+      const paths = String(step?.with?.path ?? "").split("\n").map((p) => p.trim()).filter(Boolean);
+      for (const p of paths.filter((p) => PRIVATE_PATHS.test(p))) out.push(`job ${id}: ${step.uses.split("@")[0]} of "${p}" can leak private code`);
+    }
+  }
+  return out;
+}
+
+async function gh(path) {
+  const res = await fetch(`https://api.github.com/${path}`, {
+    headers: { Accept: "application/vnd.github+json", ...(process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}) },
+  });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`GET ${path}: ${res.status}`);
+  return res.json();
+}
+
+/** Public repos named in the registry: shared public repos + every channel repo. */
+export function publicRepos(registry) {
+  const shared = registry.shared.filter((r) => r.visibility === "public").map((r) => r.repo);
+  return [...new Set([...shared, ...registry.channels.map((c) => c.repo)])];
+}
+
+async function main() {
+  const registry = JSON.parse(fs.readFileSync(new URL("../registry.json", import.meta.url), "utf8"));
+  let bad = 0;
+  for (const repo of publicRepos(registry)) {
+    const meta = await gh(`repos/${repo}`);
+    if (!meta) { console.log(`- ${repo}: not created yet`); continue; }
+    if (meta.private) { console.log(`✗ ${repo}: registry says public, GitHub says private`); bad++; continue; }
+    const dir = await gh(`repos/${repo}/contents/.github/workflows?ref=${meta.default_branch}`);
+    const files = (dir ?? []).filter((f) => /\.ya?ml$/.test(f.name));
+    for (const f of files) {
+      const text = await (await fetch(f.download_url)).text();
+      const findings = lintWorkflow(text);
+      for (const x of findings) console.log(`✗ ${repo}/${f.path}: ${x}`);
+      bad += findings.length;
+    }
+    if (!files.length) console.log(`- ${repo}: no workflows`);
+    else console.log(`✓ ${repo}: ${files.length} workflow(s) checked`);
+  }
+  if (bad) { console.error(`${bad} finding(s)`); process.exit(1); }
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) await main();
