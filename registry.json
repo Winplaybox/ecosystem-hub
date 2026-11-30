@@ -3,57 +3,57 @@
   "importedFrom": "Winplaybox/Remotion@086e147ff86157f31dd94cba13de31d468cb11b3",
   "shared": [
     {
-      "repo": "Winplaybox/video-core",
+      "repo": "winplaybox-YT/video-core",
       "visibility": "private"
     },
     {
-      "repo": "Winplaybox/video-actions",
+      "repo": "winplaybox-YT/video-actions",
       "visibility": "public"
     },
     {
-      "repo": "Winplaybox/ecosystem-hub",
+      "repo": "winplaybox-YT/ecosystem-hub",
       "visibility": "public"
     }
   ],
   "styles": [
     {
       "id": "style-divine-painted",
-      "repo": "Winplaybox/style-divine-painted",
+      "repo": "winplaybox-YT/style-divine-painted",
       "rank": 1
     },
     {
       "id": "style-storybook",
-      "repo": "Winplaybox/style-storybook",
+      "repo": "winplaybox-YT/style-storybook",
       "rank": 2
     },
     {
       "id": "style-neon-arcade",
-      "repo": "Winplaybox/style-neon-arcade",
+      "repo": "winplaybox-YT/style-neon-arcade",
       "rank": 3
     },
     {
       "id": "style-kinetic-explainer",
-      "repo": "Winplaybox/style-kinetic-explainer",
+      "repo": "winplaybox-YT/style-kinetic-explainer",
       "rank": 4
     },
     {
       "id": "style-vhs-tapes",
-      "repo": "Winplaybox/style-vhs-tapes",
+      "repo": "winplaybox-YT/style-vhs-tapes",
       "rank": 5
     },
     {
       "id": "style-stickman-survival",
-      "repo": "Winplaybox/style-stickman-survival",
+      "repo": "winplaybox-YT/style-stickman-survival",
       "rank": 6
     },
     {
       "id": "style-rail-doc",
-      "repo": "Winplaybox/style-rail-doc",
+      "repo": "winplaybox-YT/style-rail-doc",
       "rank": 7
     },
     {
       "id": "style-toon-3d",
-      "repo": "Winplaybox/style-toon-3d",
+      "repo": "winplaybox-YT/style-toon-3d",
       "rank": 8
     }
   ],
@@ -61,7 +61,7 @@
     {
       "id": "chakra-puzzle",
       "name": "Chakra Puzzle",
-      "repo": "Winplaybox/channel-chakra-puzzle",
+      "repo": "winplaybox-YT/channel-chakra-puzzle",
       "style": "style-neon-arcade",
       "wave": 0,
       "status": "legacy",
@@ -83,7 +83,7 @@
     {
       "id": "kaali-peeli-chase",
       "name": "Kaali Peeli Chase",
-      "repo": "Winplaybox/channel-kaali-peeli-chase",
+      "repo": "winplaybox-YT/channel-kaali-peeli-chase",
       "style": "style-neon-arcade",
       "wave": 1,
       "status": "legacy",
@@ -105,7 +105,7 @@
     {
       "id": "epicbharatsaga",
       "name": "EpicBharatSaga",
-      "repo": "Winplaybox/channel-epicbharatsaga",
+      "repo": "winplaybox-YT/channel-epicbharatsaga",
       "style": "style-divine-painted",
       "wave": 2,
       "status": "legacy",
@@ -125,7 +125,7 @@
     {
       "id": "chakra-marathon",
       "name": "Chakra Puzzle Marathon",
-      "repo": "Winplaybox/channel-chakra-puzzle",
+      "repo": "winplaybox-YT/channel-chakra-puzzle",
       "style": "style-neon-arcade",
       "wave": 0,
       "status": "legacy",
@@ -145,7 +145,7 @@
     {
       "id": "dharm-sankat",
       "name": "Dharm Sankat (EpicBharatSaga)",
-      "repo": "Winplaybox/channel-dharm-sankat",
+      "repo": "winplaybox-YT/channel-dharm-sankat",
       "style": "style-divine-painted",
       "wave": 2,
       "status": "legacy",
@@ -165,7 +165,7 @@
     {
       "id": "dharm-sankat-long",
       "name": "Dharm Sankat — Weekly (long)",
-      "repo": "Winplaybox/channel-dharm-sankat",
+      "repo": "winplaybox-YT/channel-dharm-sankat",
       "style": "style-divine-painted",
       "wave": 2,
       "status": "legacy",
@@ -185,7 +185,7 @@
     {
       "id": "kaun-hoon-main",
       "name": "Kaun Hoon Main? (Digital Immortals)",
-      "repo": "Winplaybox/channel-kaun-hoon-main",
+      "repo": "winplaybox-YT/channel-kaun-hoon-main",
       "style": "style-divine-painted",
       "wave": 3,
       "status": "legacy",
@@ -205,7 +205,7 @@
     {
       "id": "ebs-season-long",
       "name": "EpicBharatSaga Season (long)",
-      "repo": "Winplaybox/channel-epicbharatsaga",
+      "repo": "winplaybox-YT/channel-epicbharatsaga",
       "style": "style-divine-painted",
       "wave": 2,
       "status": "legacy",
@@ -225,7 +225,7 @@
     {
       "id": "kpc-championship",
       "name": "Kaali Peeli Chase Championship",
-      "repo": "Winplaybox/channel-kaali-peeli-chase",
+      "repo": "winplaybox-YT/channel-kaali-peeli-chase",
       "style": "style-neon-arcade",
       "wave": 1,
       "status": "legacy",
@@ -245,7 +245,7 @@
     {
       "id": "liar-lineup",
       "name": "Jasoos Bhai",
-      "repo": "Winplaybox/channel-jasoos-bhai",
+      "repo": "winplaybox-YT/channel-jasoos-bhai",
       "style": "style-neon-arcade",
       "wave": 1,
       "status": "legacy",
@@ -267,7 +267,7 @@
     {
       "id": "dimaag-lock",
       "name": "Dimaag Lock",
-      "repo": "Winplaybox/channel-dimaag-lock",
+      "repo": "winplaybox-YT/channel-dimaag-lock",
       "style": "style-neon-arcade",
       "wave": 1,
       "status": "legacy",
@@ -288,7 +288,7 @@
     {
       "id": "alltrainreels",
       "name": "AllTrainReels",
-      "repo": "Winplaybox/channel-alltrainreels",
+      "repo": "winplaybox-YT/channel-alltrainreels",
       "style": "style-rail-doc",
       "wave": 3,
       "status": "legacy",
@@ -308,7 +308,7 @@
     {
       "id": "indian-horror-tapes",
       "name": "Indian Horror Tapes",
-      "repo": "Winplaybox/channel-indian-horror-tapes",
+      "repo": "winplaybox-YT/channel-indian-horror-tapes",
       "style": "style-vhs-tapes",
       "wave": 3,
       "status": "legacy",
@@ -328,7 +328,7 @@
     {
       "id": "bachke-dikhao",
       "name": "Bachke Dikhao",
-      "repo": "Winplaybox/channel-bachke-dikhao",
+      "repo": "winplaybox-YT/channel-bachke-dikhao",
       "style": "style-stickman-survival",
       "wave": 5,
       "status": "legacy",
@@ -348,7 +348,7 @@
     {
       "id": "unpaper-short",
       "name": "Unpaper",
-      "repo": "Winplaybox/channel-unpaper",
+      "repo": "winplaybox-YT/channel-unpaper",
       "style": "style-kinetic-explainer",
       "wave": 5,
       "status": "legacy",
@@ -369,7 +369,7 @@
     {
       "id": "breaking-desk",
       "name": "Breaking Desk",
-      "repo": "Winplaybox/channel-breaking-desk",
+      "repo": "winplaybox-YT/channel-breaking-desk",
       "style": "style-kinetic-explainer",
       "wave": 5,
       "status": "legacy",
@@ -390,7 +390,7 @@
     {
       "id": "versus-split",
       "name": "Versus Split",
-      "repo": "Winplaybox/channel-versus-split",
+      "repo": "winplaybox-YT/channel-versus-split",
       "style": "style-kinetic-explainer",
       "wave": 5,
       "status": "legacy",
@@ -411,7 +411,7 @@
     {
       "id": "ai-free-hindi",
       "name": "AI Free Hindi",
-      "repo": "Winplaybox/channel-ai-free-hindi",
+      "repo": "winplaybox-YT/channel-ai-free-hindi",
       "style": "style-kinetic-explainer",
       "wave": 5,
       "status": "legacy",
@@ -431,7 +431,7 @@
     {
       "id": "mindnest-hi",
       "name": "MindNest Tales (Hindi)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -451,7 +451,7 @@
     {
       "id": "mindnest-es",
       "name": "MindNest Tales (Spanish)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -471,7 +471,7 @@
     {
       "id": "mindnest-ar",
       "name": "MindNest Tales (Arabic)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -491,7 +491,7 @@
     {
       "id": "mindnest-de",
       "name": "MindNest Tales (German)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -511,7 +511,7 @@
     {
       "id": "mindnest-ja",
       "name": "MindNest Tales (Japanese)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -531,7 +531,7 @@
     {
       "id": "mindnest-ko",
       "name": "MindNest Tales (Korean)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -551,7 +551,7 @@
     {
       "id": "mindnest-fil",
       "name": "MindNest Tales (Filipino)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -571,7 +571,7 @@
     {
       "id": "mindnest-en",
       "name": "MindNest Tales (English)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -591,7 +591,7 @@
     {
       "id": "mindnest-pt",
       "name": "MindNest Tales (Portuguese)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -611,7 +611,7 @@
     {
       "id": "mindnest-fr",
       "name": "MindNest Tales (French)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",
@@ -631,7 +631,7 @@
     {
       "id": "mindnest-vi",
       "name": "MindNest Tales (Vietnamese)",
-      "repo": "Winplaybox/channel-mindnest-tales",
+      "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
       "status": "legacy",

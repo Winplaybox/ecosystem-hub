@@ -14,9 +14,9 @@ Control room for the Winplaybox video ecosystem. Public: holds no secrets and no
 | Repo | Visibility | Role |
 |---|---|---|
 | [Winplaybox/Remotion](https://github.com/Winplaybox/Remotion) | public | Live pipeline. Never edited by ecosystem work. |
-| [video-core](https://github.com/Winplaybox/video-core) | private | Shared engine (`@winplaybox/video-core`) |
-| `style-*` | private | One visual style each, e.g. [style-neon-arcade](https://github.com/Winplaybox/style-neon-arcade) |
-| [video-actions](https://github.com/Winplaybox/video-actions) | public | Runs checks for private repos; `private-package` action for installs |
+| [video-core](https://github.com/winplaybox-YT/video-core) | private | Shared engine (`@winplaybox/video-core`) |
+| `style-*` | private | One visual style each, e.g. [style-neon-arcade](https://github.com/winplaybox-YT/style-neon-arcade) |
+| [video-actions](https://github.com/winplaybox-YT/video-actions) | public | Runs checks for private repos; `private-package` action for installs |
 | `channel-*` | public | One channel each: config, content, schedule, publish |
 
 ## Audit

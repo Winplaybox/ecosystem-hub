@@ -41,8 +41,8 @@ test("registry lists every channel once, in a known style, and only public repos
   const styles = new Set(reg.styles.map((s) => s.id));
   for (const c of reg.channels) assert.ok(styles.has(c.style), `${c.id}: unknown style ${c.style}`);
   const repos = publicRepos(reg);
-  assert.ok(repos.includes("Winplaybox/channel-chakra-puzzle"));
-  assert.ok(!repos.includes("Winplaybox/video-core"));
+  assert.ok(repos.includes("winplaybox-YT/channel-chakra-puzzle"));
+  assert.ok(!repos.includes("winplaybox-YT/video-core"));
 });
 
 test("secrets via index notation, nested expressions and secrets: inherit count as secret use", () => {

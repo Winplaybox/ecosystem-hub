@@ -2,7 +2,7 @@
 
 > **Decisions since this plan was written (they override the text below):**
 > - **No GitHub Packages.** Actions don't start in private Winplaybox repos (account billing block), so private repos can't publish
->   packages. Every build runs in a public repo instead: [video-actions](https://github.com/Winplaybox/video-actions) checks out
+>   packages. Every build runs in a public repo instead: [video-actions](https://github.com/winplaybox-YT/video-actions) checks out
 >   `video-core` / `style-*` at a pinned tag or SHA with the read-only `WINPLAYBOX_PRIVATE_TOKEN` secret, runs their checks, posts
 >   the `video-actions/check` commit status back, and its `private-package` action packs them for channel repos. Read
 >   `WINPLAYBOX_PACKAGES_TOKEN` / "GitHub Packages" below as `WINPLAYBOX_PRIVATE_TOKEN` + `private-package`.
