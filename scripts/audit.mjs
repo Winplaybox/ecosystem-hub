@@ -30,7 +30,7 @@ export function lintWorkflow(text) {
   }
   if (wf?.permissions === undefined) out.push("no top-level permissions block");
   if (wf?.permissions === "write-all") out.push("permissions: write-all");
-  if (/^\s*set -[a-z]*x/m.test(text) || /bash -[a-z]*x/.test(text)) out.push("uses set -x / bash -x (can echo secrets)");
+  if (traces(wf)) out.push("uses set -x / bash -x (can echo secrets)");
   for (const [id, job] of Object.entries(wf?.jobs ?? {})) {
     for (const step of job?.steps ?? []) {
       if (!/actions\/(upload-artifact|cache)@/.test(step?.uses ?? "")) continue;
