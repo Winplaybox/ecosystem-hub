@@ -5,7 +5,8 @@
   "requiredWhen": {
     "now": "always",
     "shadow": "a consumer repo has a channel in shadow, live or migrated",
-    "live": "a consumer repo has a channel in live or migrated"
+    "live": "a consumer repo has a channel in live or migrated",
+    "$note": "Variables with a code default only need an org value to override it."
   },
   "secrets": [
     {
@@ -1076,58 +1077,77 @@
     {
       "name": "PUBLISH_MODE",
       "purpose": "Global kill switch: dry renders and QA only, live uploads. Rollback = set to dry.",
+      "required": "now",
       "value": "dry",
       "repos": "public"
     },
     {
       "name": "GEMINI_MODEL",
       "purpose": "Text model for scripts",
-      "repos": "channels"
+      "required": "shadow",
+      "repos": "channels",
+      "default": "gemini-3.8-flash"
     },
     {
       "name": "GEMINI_TTS_MODEL",
       "purpose": "Gemini TTS model",
+      "required": "shadow",
       "repos": "channels"
     },
     {
       "name": "GEMINI_IMAGE_MODEL",
       "purpose": "Image model for art",
-      "repos": "channels"
+      "required": "shadow",
+      "repos": "channels",
+      "default": "gemini-2.5-flash-image"
     },
     {
       "name": "EDGE_TTS_VOICE",
       "purpose": "Default Edge TTS voice",
-      "repos": "channels"
+      "required": "shadow",
+      "repos": "channels",
+      "default": "hi-IN-MadhurNeural"
     },
     {
       "name": "WHISPER_MODEL",
       "purpose": "WhisperX model size",
-      "repos": "channels"
+      "required": "shadow",
+      "repos": "channels",
+      "default": "small"
     },
     {
       "name": "TG_ADMIN_ID",
       "purpose": "Telegram chat that receives alerts",
+      "required": "shadow",
       "repos": "channels"
     },
     {
       "name": "SOCIAL_GAP_MIN",
       "purpose": "Minutes between cross-posts",
-      "repos": "channels"
+      "required": "shadow",
+      "repos": "channels",
+      "default": "5"
     },
     {
       "name": "RETENTION_DAYS",
       "purpose": "Days to keep rendered outputs",
-      "repos": "channels"
+      "required": "shadow",
+      "repos": "channels",
+      "default": "30"
     },
     {
       "name": "META_RETENTION_DAYS",
       "purpose": "Days to keep Meta upload records",
-      "repos": "channels"
+      "required": "shadow",
+      "repos": "channels",
+      "default": "2"
     },
     {
       "name": "GH_MODELS_MODEL",
       "purpose": "GitHub Models fallback model",
-      "repos": "channels"
+      "required": "shadow",
+      "repos": "channels",
+      "default": "openai/gpt-4o-mini"
     }
   ],
   "replaced": {

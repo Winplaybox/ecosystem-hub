@@ -25,7 +25,11 @@ const cfg = {
     { name: "YT_B", purpose: "p", required: "live", repos: ["o/channel-b"] },
     { name: "GEMINI", purpose: "p", required: "shadow", repos: "channels" },
   ],
-  variables: [{ name: "PUBLISH_MODE", purpose: "p", value: "dry", repos: "public" }],
+  variables: [
+    { name: "PUBLISH_MODE", purpose: "p", required: "now", value: "dry", repos: "public" },
+    { name: "MODEL", purpose: "p", required: "shadow", default: "m1", repos: "channels" },
+    { name: "TG_ID", purpose: "p", required: "live", repos: "channels" },
+  ],
 };
 
 test("required follows the lifecycle of the consumer channels", () => {
@@ -33,6 +37,14 @@ test("required follows the lifecycle of the consumer channels", () => {
   assert.equal(isRequired(cfg.secrets[1], reg), false);
   assert.equal(isRequired(cfg.secrets[2], reg), false);
   assert.equal(isRequired(cfg.secrets[3], reg), true);
+});
+
+test("variables follow the lifecycle; a code default makes the org value optional", () => {
+  const live = structuredClone(reg);
+  live.channels[1].status = "live";
+  assert.deepEqual(diffLive(cfg, live, { secrets: { PRIV: { visibility: "all" }, GEMINI: { visibility: "all" }, YT_B: { visibility: "all" } }, variables: { PUBLISH_MODE: { visibility: "all" } } }, {}), [
+    "org variable TG_ID: missing (required: live)",
+  ]);
 });
 
 test("offline lint flags values, duplicates and channels without a token entry", () => {
