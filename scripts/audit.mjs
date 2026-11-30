@@ -23,8 +23,7 @@ export function lintWorkflow(text) {
   let wf;
   try { wf = parse(text); } catch (e) { return [`invalid YAML: ${e.message}`]; }
   const on = triggers(wf?.on);
-  const usesSecrets = SECRET.test(text);
-  if (usesSecrets) {
+  if (usesSecrets(text, wf)) {
     for (const t of on.filter((t) => UNTRUSTED.includes(t))) out.push(`uses secrets and runs on ${t}`);
   } else if (on.includes("pull_request_target")) {
     out.push("runs on pull_request_target");
