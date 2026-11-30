@@ -45,7 +45,7 @@ export function lintWorkflow(text) {
   if (traces(wf)) out.push("uses set -x / bash -x (can echo secrets)");
   for (const [id, job] of Object.entries(wf?.jobs ?? {})) {
     for (const step of job?.steps ?? []) {
-      if (!/actions\/(upload-artifact|cache)@/.test(step?.uses ?? "")) continue;
+      if (!/actions\/(upload-artifact|cache(\/save)?)@/.test(step?.uses ?? "")) continue;
       const paths = String(step?.with?.path ?? "").split("\n").map((p) => p.trim()).filter(Boolean);
       for (const p of paths.filter((p) => PRIVATE_PATHS.test(p))) out.push(`job ${id}: ${step.uses.split("@")[0]} of "${p}" can leak private code`);
     }
