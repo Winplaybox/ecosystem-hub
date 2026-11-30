@@ -17,6 +17,18 @@ function triggers(on) {
   return Object.keys(on ?? {});
 }
 
+const TRACE = /(^|[;&|(\s])(set\s+-[a-z]*x|bash\s+-[a-z]*x)/;
+function traces(wf) {
+  const shells = [wf?.defaults?.run?.shell];
+  const scripts = [];
+  for (const job of Object.values(wf?.jobs ?? {})) {
+    shells.push(job?.defaults?.run?.shell);
+    for (const step of job?.steps ?? []) { shells.push(step?.shell); scripts.push(step?.run); }
+  }
+  const code = (s) => String(s ?? "").split("\n").map((l) => l.replace(/(^|\s)#.*$/, "")).join("\n");
+  return [...shells, ...scripts].some((s) => TRACE.test(code(s)));
+}
+
 /** Findings for one workflow file. `text` is the raw YAML. */
 export function lintWorkflow(text) {
   const out = [];
