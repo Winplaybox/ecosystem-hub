@@ -72,12 +72,20 @@ export function plan(desired, existing) {
   };
 }
 
-async function call(key, method, path, body) {
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// PUT /jobs allows 1 request/s and 5/min; other calls allow 5/s.
+const CREATE_GAP_MS = 13_000;
+
+async function call(key, method, path, body, tries = 4) {
   const r = await fetch(API + path, {
     method,
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
     body: body ? JSON.stringify(body) : undefined
   });
+  if (r.status === 429 && tries > 1) {
+    await sleep(65_000);
+    return call(key, method, path, body, tries - 1);
+  }
   if (!r.ok) throw new Error(`${method} ${path}: HTTP ${r.status}`);
   const text = await r.text();
   return text ? JSON.parse(text) : {};
@@ -92,9 +100,18 @@ async function main() {
   const p = plan(desiredJobs(manifest, token), jobs ?? []);
   console.log(`create ${p.create.length}, update ${p.update.length}, remove ${p.remove.length}${dry ? " (dry)" : ""}`);
   if (dry) return;
-  for (const job of p.create) await call(key, "PUT", "/jobs", { job });
-  for (const { id, job } of p.update) await call(key, "PATCH", `/jobs/${id}`, { job });
-  for (const id of p.remove) await call(key, "DELETE", `/jobs/${id}`);
+  for (const [i, job] of p.create.entries()) {
+    if (i) await sleep(CREATE_GAP_MS);
+    await call(key, "PUT", "/jobs", { job });
+  }
+  for (const { id, job } of p.update) {
+    await call(key, "PATCH", `/jobs/${id}`, { job });
+    await sleep(250);
+  }
+  for (const id of p.remove) {
+    await call(key, "DELETE", `/jobs/${id}`);
+    await sleep(250);
+  }
   console.log("synced");
 }
 
