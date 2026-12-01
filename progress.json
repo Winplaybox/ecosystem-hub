@@ -184,8 +184,8 @@
           "status": "next"
         },
         {
-          "title": "Chakra gate: shared ledger (no double post)",
-          "status": "todo"
+          "title": "Chakra gate: shared ledger (read done; write/claim next)",
+          "status": "next"
         },
         {
           "title": "Chakra gate: upload + live switch",
@@ -268,7 +268,33 @@
           "status": "todo"
         },
         {
-          "title": "Customer dashboard with YouSEO features/pricing",
+          "title": "Super admin: TOTP 2FA + 30-min admin sessions",
+          "status": "next",
+          "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/57"
+        },
+        {
+          "title": "Plans: Free + Pro (Creator kept for existing subscribers)",
+          "status": "next",
+          "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/58"
+        },
+        {
+          "title": "Tool engine + first 8 tools (English + Hindi)",
+          "status": "todo"
+        },
+        {
+          "title": "Bring-your-own AI key (encrypted, save & test)",
+          "status": "todo"
+        },
+        {
+          "title": "Public SEO tool pages, landing, pricing, legal",
+          "status": "todo"
+        },
+        {
+          "title": "Usage meter, history, saved library, onboarding, goals",
+          "status": "todo"
+        },
+        {
+          "title": "Android app + Google Play Billing (after web MVP)",
           "status": "todo"
         }
       ]
