@@ -33,7 +33,7 @@ export function lintConfig(config, registry) {
     if (seen.has(e.name)) out.push(`${kind} ${e.name}: listed twice`);
     seen.add(e.name);
     if (!e.purpose) out.push(`${kind} ${e.name}: no purpose`);
-    if (kind === "secret" && !(e.required in ACTIVE)) out.push(`secret ${e.name}: unknown required "${e.required}"`);
+    if (!(e.required in ACTIVE)) out.push(`${kind} ${e.name}: unknown required "${e.required}"`);
     if (kind === "secret" && "value" in e) out.push(`secret ${e.name}: has a value in a public file`);
     if (!["public", "channels"].includes(e.repos) && !(Array.isArray(e.repos) && e.repos.length)) out.push(`${kind} ${e.name}: bad repos`);
     for (const r of Array.isArray(e.repos) ? e.repos : []) if (!known.has(r)) out.push(`${kind} ${e.name}: unknown repo ${r}`);
@@ -63,7 +63,7 @@ export function diffLive(config, registry, org, repos) {
     for (const name of Object.keys(orgMap)) if (!managed.has(name)) out.push(`org ${kind} ${name}: not in config.json`);
     for (const e of entries) {
       const o = orgMap[e.name];
-      const required = kind === "variable" || isRequired(e, registry);
+      const required = isRequired(e, registry) && e.default === undefined;
       if (!o) { if (required) out.push(`org ${kind} ${e.name}: missing (required: ${e.required ?? "now"})`); continue; }
       const need = consumers(e, registry).filter((r) => r in repos);
       if (o.visibility === "private") out.push(`org ${kind} ${e.name}: visibility "private" does not reach public repos`);

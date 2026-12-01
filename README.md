@@ -35,7 +35,7 @@ GITHUB_TOKEN=$(gh auth token) npm run audit
 
 ## Config (secrets and variables)
 
-`config.json` is the single source of truth for every Actions secret and variable name in winplaybox-YT: purpose, consumer repos and the lifecycle stage that needs it (`now`, `shadow`, `live`). Values never go in this repo. Each one is set once at org level.
+`config.json` is the single source of truth for every Actions secret and variable name in winplaybox-YT: purpose, consumer repos and the lifecycle stage that needs it (`now`, `shadow`, `live`). A variable with a `default` (the value the code falls back to) never fails the audit; set it at org level only to override. Values never go in this repo. Each one is set once at org level.
 
 `config-audit.yml` runs daily (schedule and manual only) with the read-only `HUB_CONFIG_AUDIT_TOKEN` (Secrets, Variables and Metadata read). It lists names, never values, and fails when:
 
