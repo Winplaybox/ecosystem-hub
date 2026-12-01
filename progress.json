@@ -278,6 +278,10 @@
           "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/58"
         },
         {
+          "title": "Design system (OVD Base theme, components) on every screen",
+          "status": "next"
+        },
+        {
           "title": "Tool engine + first 8 tools (English + Hindi)",
           "status": "todo"
         },
