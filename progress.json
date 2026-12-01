@@ -284,11 +284,12 @@
         },
         {
           "title": "Tool engine + first 8 tools (English + Hindi)",
-          "status": "next"
+          "status": "done",
+          "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/61"
         },
         {
           "title": "Bring-your-own AI key (encrypted, save & test)",
-          "status": "todo"
+          "status": "next"
         },
         {
           "title": "Public SEO tool pages, landing, pricing, legal",
