@@ -269,13 +269,17 @@
         },
         {
           "title": "Super admin: TOTP 2FA + 30-min admin sessions",
-          "status": "next",
+          "status": "done",
           "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/57"
         },
         {
           "title": "Plans: Free + Pro (Creator kept for existing subscribers)",
-          "status": "next",
+          "status": "done",
           "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/58"
+        },
+        {
+          "title": "Design system (OVD Base theme, components) on every screen",
+          "status": "next"
         },
         {
           "title": "Tool engine + first 8 tools (English + Hindi)",
