@@ -108,7 +108,7 @@
           "id": "studio",
           "title": "Studio controls",
           "status": "next",
-          "sub": "1 of 5"
+          "sub": "2 of 5"
         }
       ]
     }
@@ -238,12 +238,13 @@
         },
         {
           "title": "Super admin: Ecosystem progress tab",
-          "status": "next",
+          "status": "done",
           "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/55"
         },
         {
           "title": "Super admin: Buffer view",
-          "status": "next"
+          "status": "done",
+          "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/56"
         },
         {
           "title": "GitHub App (needs owner phone tap)",
