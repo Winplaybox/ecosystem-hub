@@ -6,6 +6,7 @@ Control room for the Winplaybox video ecosystem. Public: holds no secrets and no
 |---|---|
 | [`docs/PLAN.md`](docs/PLAN.md) | Build plan: repo map, security rules, styles, migration waves, milestones |
 | [`docs/TOOLS.md`](docs/TOOLS.md) | Research findings for the 19 tools (license, CI fit, verdict) |
+| [`progress.json`](progress.json) | Ecosystem progress: diagram stages and every work item with its status. Shown in Creator Intelligence super admin → Ecosystem. Update it in the PR that finishes an item. |
 | [`registry.json`](registry.json) | Every channel → its new repo, style, wave and migration `status`; every style repo |
 | [`scripts/audit.mjs`](scripts/audit.mjs) | Lints every public ecosystem repo's workflows against PLAN §1.5 |
 
