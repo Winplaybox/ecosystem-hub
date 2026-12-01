@@ -2,79 +2,300 @@
   "$comment": "Single source for ecosystem progress. Update the item's status in the same PR that finishes it. status: done | next | blocked | todo. Public: no secrets, no money figures.",
   "updated": "2026-12-01",
   "stages": [
-    { "id": "shared", "label": "1. Shared code", "nodes": [
-      { "id": "core", "title": "video-core", "status": "done" },
-      { "id": "styles", "title": "style-* repos", "status": "next", "sub": "1 of 7" },
-      { "id": "actions", "title": "video-actions", "status": "done" }
-    ]},
-    { "id": "channel", "label": "2. One repo per channel (same template)", "nodes": [
-      { "id": "template", "title": "channel-template", "status": "next" },
-      { "id": "repos", "title": "channel-<name> repos", "status": "next", "sub": "1 of 28" }
-    ]},
-    { "id": "gates", "label": "3. Gates per channel", "nodes": [
-      { "id": "voice", "title": "Voice clips", "status": "next" },
-      { "id": "parity", "title": "Frame parity", "status": "done" },
-      { "id": "dryrun", "title": "7-day dry run", "status": "todo" },
-      { "id": "ledger", "title": "Shared ledger", "status": "todo" },
-      { "id": "switch", "title": "Upload + switch", "status": "todo" }
-    ]},
-    { "id": "run", "label": "4. Schedule and publish", "nodes": [
-      { "id": "cron", "title": "cron-job.org", "status": "done" },
-      { "id": "remotion", "title": "Remotion (live today)", "status": "done", "sub": "until switch" },
-      { "id": "platforms", "title": "YouTube, IG, FB", "status": "done" }
-    ]},
-    { "id": "watch", "label": "5. Super admin dashboard", "nodes": [
-      { "id": "ci", "title": "Creator Intelligence", "status": "done", "sub": "audits, plans" },
-      { "id": "studio", "title": "Studio controls", "status": "next", "sub": "1 of 5" }
-    ]}
+    {
+      "id": "shared",
+      "label": "1. Shared code",
+      "nodes": [
+        {
+          "id": "core",
+          "title": "video-core",
+          "status": "done"
+        },
+        {
+          "id": "styles",
+          "title": "style-* repos",
+          "status": "next",
+          "sub": "1 of 7"
+        },
+        {
+          "id": "actions",
+          "title": "video-actions",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "channel",
+      "label": "2. One repo per channel (same template)",
+      "nodes": [
+        {
+          "id": "template",
+          "title": "channel-template",
+          "status": "done"
+        },
+        {
+          "id": "repos",
+          "title": "channel-<name> repos",
+          "status": "next",
+          "sub": "1 of 28"
+        }
+      ]
+    },
+    {
+      "id": "gates",
+      "label": "3. Gates per channel",
+      "nodes": [
+        {
+          "id": "voice",
+          "title": "Voice clips",
+          "status": "next"
+        },
+        {
+          "id": "parity",
+          "title": "Frame parity",
+          "status": "done"
+        },
+        {
+          "id": "dryrun",
+          "title": "7-day dry run",
+          "status": "todo"
+        },
+        {
+          "id": "ledger",
+          "title": "Shared ledger",
+          "status": "todo"
+        },
+        {
+          "id": "switch",
+          "title": "Upload + switch",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "4. Schedule and publish",
+      "nodes": [
+        {
+          "id": "cron",
+          "title": "cron-job.org",
+          "status": "done"
+        },
+        {
+          "id": "remotion",
+          "title": "Remotion (live today)",
+          "status": "done",
+          "sub": "until switch"
+        },
+        {
+          "id": "platforms",
+          "title": "YouTube, IG, FB",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "label": "5. Super admin dashboard",
+      "nodes": [
+        {
+          "id": "ci",
+          "title": "Creator Intelligence",
+          "status": "done",
+          "sub": "audits, plans"
+        },
+        {
+          "id": "studio",
+          "title": "Studio controls",
+          "status": "next",
+          "sub": "1 of 5"
+        }
+      ]
+    }
   ],
   "areas": [
-    { "id": "foundation", "name": "Ecosystem foundation", "items": [
-      { "title": "video-core (shared engines, voice, render)", "status": "done" },
-      { "title": "video-actions (public runner for private code)", "status": "done" },
-      { "title": "ecosystem-hub (plan, registry, daily config audit)", "status": "done" },
-      { "title": "Org secrets/variables as single source", "status": "done" },
-      { "title": "cron-job.org on-time scheduler (13 jobs)", "status": "done" },
-      { "title": "daily-devotional-shorts moved to winplaybox-YT", "status": "done" },
-      { "title": "style-neon-arcade (first style repo)", "status": "done" },
-      { "title": "channel-template: one pattern for every channel repo", "status": "next", "link": "https://github.com/winplaybox-YT/channel-template/pull/1" },
-      { "title": "Ecosystem progress file (this file) + org homepage", "status": "next" },
-      { "title": "Other style repos (divine-painted, storybook, kinetic, vhs, stickman, rail-doc)", "status": "todo" }
-    ]},
-    { "id": "repos", "name": "Channel repos and gates", "items": [
-      { "title": "channel-chakra-puzzle repo", "status": "done" },
-      { "title": "Chakra gate: frame parity with live (posts 1-60)", "status": "done" },
-      { "title": "Chakra gate: voice clips", "status": "next" },
-      { "title": "Chakra gate: 7-day side-by-side dry run", "status": "todo" },
-      { "title": "Chakra gate: shared ledger (no double post)", "status": "todo" },
-      { "title": "Chakra gate: upload + live switch", "status": "todo" },
-      { "title": "Repos for the other 27 channel entries (from template)", "status": "todo" },
-      { "title": "Stop Remotion + old daily-devotional-shorts", "status": "todo" }
-    ]},
-    { "id": "dashboard", "name": "Creator Intelligence (dashboard)", "items": [
-      { "title": "Deployed on creator.winplaybox.in, health ok", "status": "done" },
-      { "title": "Google login + password login, super admin", "status": "done" },
-      { "title": "19 YouTube channels connected", "status": "done" },
-      { "title": "Plans and limits, Dodo Payments live", "status": "done" },
-      { "title": "Channel audit screen + all-channels dashboard", "status": "done" },
-      { "title": "Daily encrypted backup off the VPS", "status": "done" },
-      { "title": "Repo moved to winplaybox-YT and private", "status": "done" },
-      { "title": "Super admin: Pipelines view (read-only)", "status": "done" },
-      { "title": "Super admin: Ecosystem progress tab", "status": "next" },
-      { "title": "Super admin: Buffer view", "status": "next" },
-      { "title": "GitHub App (needs owner phone tap)", "status": "blocked" },
-      { "title": "Super admin: schedule + auto-publish controls", "status": "todo" },
-      { "title": "Super admin: Add channel (creates repo from template)", "status": "todo" },
-      { "title": "Super admin: Ideas with approval", "status": "todo" },
-      { "title": "IG/FB connect (Meta app)", "status": "todo" },
-      { "title": "Customer dashboard with YouSEO features/pricing", "status": "todo" }
-    ]},
-    { "id": "live", "name": "Live channels kept running (Remotion)", "items": [
-      { "title": "Dharm Sankat posts 15-45", "status": "done" },
-      { "title": "Kaun Hoon Main posts 15-45", "status": "done" },
-      { "title": "EpicBharatSaga Ganesh season EP21-28 + review fixes", "status": "done" },
-      { "title": "MindNest generator survives cut-off, overload and timeouts", "status": "done" },
-      { "title": "MindNest fable 8 (Gemini image quota resets 2 Dec 13:30 IST)", "status": "blocked" }
-    ]}
+    {
+      "id": "foundation",
+      "name": "Ecosystem foundation",
+      "items": [
+        {
+          "title": "video-core (shared engines, voice, render)",
+          "status": "done"
+        },
+        {
+          "title": "video-actions (public runner for private code)",
+          "status": "done"
+        },
+        {
+          "title": "ecosystem-hub (plan, registry, daily config audit)",
+          "status": "done"
+        },
+        {
+          "title": "Org secrets/variables as single source",
+          "status": "done"
+        },
+        {
+          "title": "cron-job.org on-time scheduler (13 jobs)",
+          "status": "done"
+        },
+        {
+          "title": "daily-devotional-shorts moved to winplaybox-YT",
+          "status": "done"
+        },
+        {
+          "title": "style-neon-arcade (first style repo)",
+          "status": "done"
+        },
+        {
+          "title": "channel-template: one pattern for every channel repo",
+          "status": "done",
+          "link": "https://github.com/winplaybox-YT/channel-template/pull/1"
+        },
+        {
+          "title": "Ecosystem progress file (this file) + org homepage",
+          "status": "done",
+          "link": "https://github.com/winplaybox-YT/.github/pull/1"
+        },
+        {
+          "title": "Other style repos (divine-painted, storybook, kinetic, vhs, stickman, rail-doc)",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "name": "Channel repos and gates",
+      "items": [
+        {
+          "title": "channel-chakra-puzzle repo",
+          "status": "done"
+        },
+        {
+          "title": "Chakra gate: frame parity with live (posts 1-60)",
+          "status": "done"
+        },
+        {
+          "title": "Chakra gate: voice clips",
+          "status": "next"
+        },
+        {
+          "title": "Chakra gate: 7-day side-by-side dry run",
+          "status": "todo"
+        },
+        {
+          "title": "Chakra gate: shared ledger (no double post)",
+          "status": "todo"
+        },
+        {
+          "title": "Chakra gate: upload + live switch",
+          "status": "todo"
+        },
+        {
+          "title": "Repos for the other 27 channel entries (from template)",
+          "status": "todo"
+        },
+        {
+          "title": "Stop Remotion + old daily-devotional-shorts",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "dashboard",
+      "name": "Creator Intelligence (dashboard)",
+      "items": [
+        {
+          "title": "Deployed on creator.winplaybox.in, health ok",
+          "status": "done"
+        },
+        {
+          "title": "Google login + password login, super admin",
+          "status": "done"
+        },
+        {
+          "title": "19 YouTube channels connected",
+          "status": "done"
+        },
+        {
+          "title": "Plans and limits, Dodo Payments live",
+          "status": "done"
+        },
+        {
+          "title": "Channel audit screen + all-channels dashboard",
+          "status": "done"
+        },
+        {
+          "title": "Daily encrypted backup off the VPS",
+          "status": "done"
+        },
+        {
+          "title": "Repo moved to winplaybox-YT and private",
+          "status": "done"
+        },
+        {
+          "title": "Super admin: Pipelines view (read-only)",
+          "status": "done"
+        },
+        {
+          "title": "Super admin: Ecosystem progress tab",
+          "status": "next",
+          "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/55"
+        },
+        {
+          "title": "Super admin: Buffer view",
+          "status": "next"
+        },
+        {
+          "title": "GitHub App (needs owner phone tap)",
+          "status": "blocked"
+        },
+        {
+          "title": "Super admin: schedule + auto-publish controls",
+          "status": "todo"
+        },
+        {
+          "title": "Super admin: Add channel (creates repo from template)",
+          "status": "todo"
+        },
+        {
+          "title": "Super admin: Ideas with approval",
+          "status": "todo"
+        },
+        {
+          "title": "IG/FB connect (Meta app)",
+          "status": "todo"
+        },
+        {
+          "title": "Customer dashboard with YouSEO features/pricing",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "name": "Live channels kept running (Remotion)",
+      "items": [
+        {
+          "title": "Dharm Sankat posts 15-45",
+          "status": "done"
+        },
+        {
+          "title": "Kaun Hoon Main posts 15-45",
+          "status": "done"
+        },
+        {
+          "title": "EpicBharatSaga Ganesh season EP21-28 + review fixes",
+          "status": "done"
+        },
+        {
+          "title": "MindNest generator survives cut-off, overload and timeouts",
+          "status": "done"
+        },
+        {
+          "title": "MindNest fable 8 (Gemini image quota resets 2 Dec 13:30 IST)",
+          "status": "blocked"
+        }
+      ]
+    }
   ]
 }
