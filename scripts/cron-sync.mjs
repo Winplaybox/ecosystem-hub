@@ -2,6 +2,7 @@
 // Jobs it owns are titled "ytops <repo>/<workflow> <cron>"; anything else in the account is left alone.
 // Usage: CRONJOB_API_KEY=... GH_DISPATCH_TOKEN=... node scripts/cron-sync.mjs [--dry]
 import { readFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
 
 const API = "https://api.cron-job.org";
 const PREFIX = "ytops ";
@@ -115,7 +116,7 @@ async function main() {
   console.log("synced");
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((e) => {
     console.error(e.message);
     process.exit(1);
