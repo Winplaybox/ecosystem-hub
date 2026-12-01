@@ -48,7 +48,7 @@
         {
           "id": "voice",
           "title": "Voice clips",
-          "status": "next"
+          "status": "done"
         },
         {
           "id": "parity",
@@ -58,7 +58,7 @@
         {
           "id": "dryrun",
           "title": "7-day dry run",
-          "status": "todo"
+          "status": "next"
         },
         {
           "id": "ledger",
@@ -176,11 +176,12 @@
         },
         {
           "title": "Chakra gate: voice clips",
-          "status": "next"
+          "status": "done",
+          "link": "https://github.com/winplaybox-YT/channel-chakra-puzzle/pull/3"
         },
         {
           "title": "Chakra gate: 7-day side-by-side dry run",
-          "status": "todo"
+          "status": "next"
         },
         {
           "title": "Chakra gate: shared ledger (no double post)",
