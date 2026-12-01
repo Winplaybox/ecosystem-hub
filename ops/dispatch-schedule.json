@@ -1,0 +1,16 @@
+{
+  "$comment": "GitHub runs scheduled workflows hours late or not at all on busy runners (daily-devotional's 00:30 UTC publish starts ~08:30 UTC every day). cron-job.org calls workflow_dispatch at these UTC times instead; the workflows keep their own cron as a fallback, so every target must be safe to run twice (concurrency group + idempotent upload or dry-only). Sync with: CRONJOB_API_KEY=... GH_DISPATCH_TOKEN=... npm run cron-sync. weekly-longform is left out on purpose: its upload has no duplicate guard.",
+  "ref": "main",
+  "jobs": [
+    { "repo": "winplaybox-YT/daily-devotional-shorts", "workflow": "daily-shorts-publisher.yml", "cron": ["30 0 * * *", "17 1 * * *", "47 2 * * *", "30 6 * * *"] },
+    { "repo": "winplaybox-YT/daily-devotional-shorts", "workflow": "youtube-comment-intake.yml", "cron": ["*/15 * * * *"] },
+    { "repo": "winplaybox-YT/daily-devotional-shorts", "workflow": "youtube-analytics.yml", "cron": ["0 4 * * *"] },
+    { "repo": "winplaybox-YT/daily-devotional-shorts", "workflow": "workflow-health-monitor.yml", "cron": ["*/30 * * * *"] },
+    { "repo": "winplaybox-YT/channel-chakra-puzzle", "workflow": "publish.yml", "cron": ["7 * * * *"] },
+    { "repo": "winplaybox-YT/channel-chakra-puzzle", "workflow": "verify.yml", "cron": ["15 2 * * *"] },
+    { "repo": "winplaybox-YT/channel-chakra-puzzle", "workflow": "golden.yml", "cron": ["40 2 * * 1"] },
+    { "repo": "winplaybox-YT/video-actions", "workflow": "private-ci.yml", "cron": ["*/10 * * * *"] },
+    { "repo": "winplaybox-YT/ecosystem-hub", "workflow": "audit.yml", "cron": ["30 3 * * *"] },
+    { "repo": "winplaybox-YT/ecosystem-hub", "workflow": "config-audit.yml", "cron": ["45 3 * * *"] }
+  ]
+}
